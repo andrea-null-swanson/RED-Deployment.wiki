@@ -1,6 +1,40 @@
 Welcome to the RED-Deployment wiki!
 
-#H1
-Project Name Red Delivery System
-Team Members and Email Addresses
-Faculty Sponsor
+# Project Name Red Delivery System
+
+#### Faculty Sponsor
+Dr. Markus Wilde mwilde@fit.edu
+
+#### Team Members and Email Addresses
+|Name|Role|Email|
+|----------|-----------|-----------------|
+|Andrea Swanson | Software Lead | aswanson2016@my.fit.edu
+|Marley Scott | Electronics Lead |mscott2016@my.fit.edu
+|Miguel Colmenares | Software and Electronics Support | mcolmenares2017@my.fit.edu
+|Basilio Caruso | Project Manager | bcaruso2016@my.fit.edu
+|Murtaza Fatakdawala | Control Systems Support | mfatakdawala2016@my.fit.edu
+|Akshata Patil | Aerodynamics and Stability Lead | apatil2016@my.fit.edu
+|Syed Faique Al Hussain | Stability Support |salhussain2016@my.fit.edu
+|George Chen | Control Systems Lead | gchen2016@my.fit.edu
+|Michael Heath | Structural Engineer | mheath2017@my.fit.edu
+|Nishant Sriram Narayanan | Supporting Structural Engineer | nnarayanan2016@my.fit.edu
+|Joao Nene | Supporting Structural Engineer | jnene2016@my.fit.edu
+
+
+                                                      First Semester
+
+|Task|Deliverables|
+|-------------|:---------:|
+|Plan (Sept 9)|[Plan](https://github.com/andrea-null-swanson/RED-Deployment/blob/master/RED_ProjectPlan.pdf), [Presentation](https://github.com/andrea-null-swanson/RED-Deployment/blob/master/RED_ProjectPlan_Fall.pptx)|
+|Milestone 1 (September 30)| Plan, Presentation|
+|Milestone 2 (October 28)| Requirement, Design, Presentation, Progress Evaluation|
+|Milestone 3 (November 25)| Presentation, Progress Evaluation|
+
+                                                      Second Semester
+
+|Task|Deliverables|
+|-------------|:---------:|
+|Plan (January 22)|Plan, Presentation|
+|Milestone 4 (February 17)| Plan, Presentation|
+|Milestone 5 (March 23)| Requirement, Design, Presentation, Progress Evaluation|
+|Milestone 6 (April 20)| Presentation, Progress Evaluation|
