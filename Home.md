@@ -2,8 +2,8 @@ Welcome to the RED-Deployment wiki!
 
 # Project Name Red Delivery System
 
-#### Faculty Sponsor
-Dr. Markus Wilde mwilde@fit.edu
+#### Faculty Advisor
+Siddhartha (Sid) Bhattacharyya sbhattacharyya@fit.edu
 
 #### Team Members and Email Addresses
 |Name|Role|Email|
