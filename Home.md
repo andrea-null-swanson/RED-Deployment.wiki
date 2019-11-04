@@ -27,7 +27,7 @@ Siddhartha (Sid) Bhattacharyya sbhattacharyya@fit.edu
 |-------------|:---------:|
 |Plan (Sept 9)|[Plan](https://github.com/andrea-null-swanson/RED-Deployment/blob/master/RED_ProjectPlan.pdf), [Presentation](https://github.com/andrea-null-swanson/RED-Deployment/blob/master/RED_ProjectPlan_Fall.pptx)|
 |Milestone 1 (September 30)| [Test Plan](https://github.com/andrea-null-swanson/RED-Deployment/blob/master/TestPlan.pdf), [Requirements](https://github.com/andrea-null-swanson/RED-Deployment/blob/master/SoftwareRequirements.pdf), [Software Design Document](https://github.com/andrea-null-swanson/RED-Deployment/blob/master/SoftwareDesignDocument.pdf), [Presentation](https://github.com/andrea-null-swanson/RED-Deployment/blob/master/Milestone1_presentation.pptx), [Progress Evaluation](https://github.com/andrea-null-swanson/RED-Deployment/blob/master/ProgressEvaluation1.pdf)|
-|Milestone 2 (October 28)| Requirement, Design, Presentation, Progress Evaluation|
+|Milestone 2 (October 28)| [Presentation](https://github.com/andrea-null-swanson/RED-Deployment/blob/master/Milestone2.pptx), Progress Evaluation|
 |Milestone 3 (November 25)| Presentation, Progress Evaluation|
 
                                                       Second Semester
