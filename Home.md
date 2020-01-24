@@ -34,7 +34,7 @@ Siddhartha (Sid) Bhattacharyya sbhattacharyya@fit.edu
 
 |Task|Deliverables|
 |-------------|:---------:|
-|Plan (January 22)|[Plan](https://github.com/andrea-null-swanson/RED-Deployment/blob/master/ProjectPlan_Spring.pdf), Presentation|
+|Plan (January 22)|[Plan](https://github.com/andrea-null-swanson/RED-Deployment/blob/master/ProjectPlan_Spring.pdf), [Presentation](https://github.com/andrea-null-swanson/RED-Deployment/blob/master/ProjectPlan_Spring.pptx)|
 |Milestone 4 (February 17)| Plan, Presentation|
 |Milestone 5 (March 23)| Requirement, Design, Presentation, Progress Evaluation|
 |Milestone 6 (April 20)| Presentation, Progress Evaluation|
