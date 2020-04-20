@@ -1,6 +1,6 @@
 Welcome to the RED-Deployment wiki!
 
-# Project Name Red Delivery System
+#  Red Delivery System
 
 #### Faculty Advisor
 Siddhartha (Sid) Bhattacharyya sbhattacharyya@fit.edu
