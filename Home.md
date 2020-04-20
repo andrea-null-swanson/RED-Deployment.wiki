@@ -38,3 +38,11 @@ Siddhartha (Sid) Bhattacharyya sbhattacharyya@fit.edu
 |Milestone 4 (February 17)| [Presentation](https://github.com/andrea-null-swanson/RED-Deployment/blob/master/Milestone4-3.pptx), [Progress Evaluation](https://github.com/andrea-null-swanson/RED-Deployment/blob/master/ProgressEvaluation3.pdf)|
 |Milestone 5 (March 30)| [Presentation](https://github.com/andrea-null-swanson/RED-Deployment/blob/master/Milestone5.pptx) [Progress Evaluation](https://github.com/andrea-null-swanson/RED-Deployment/blob/master/ProgressEvaluation5-2.pdf)|
 |Milestone 6 (April 20)| Presentation, Progress Evaluation|
+                                                      
+                                                      Senior Design Showcase
+|Deliverables|
+|-------------|
+|Poster|
+|E book Page|
+|Video|
+|Manual|
