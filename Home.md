@@ -44,5 +44,4 @@ Siddhartha (Sid) Bhattacharyya sbhattacharyya@fit.edu
 |-------------|
 |Poster|
 |E book Page|
-|Video|
-|Manual|
+|[Video](https://youtu.be/7E3HIsM8VjE)|
