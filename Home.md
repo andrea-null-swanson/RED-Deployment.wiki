@@ -1,7 +1,12 @@
-## [**Submission for CSE Senior Cup**](https://github.com/andrea-null-swanson/RED-Deployment/wiki/Submission-for-CSE-Senior-Cup)
-### Click on above link to go to the CSE Senior Cup Submission for this Project
-
 #  Red Delivery System
+
+***
+## [**Submission for CSE Senior Cup**](https://github.com/andrea-null-swanson/RED-Deployment/wiki/Submission-for-CSE-Senior-Cup)
+#### Click on above link to go to the CSE Senior Cup Submission for this Project
+
+***
+
+
 #### Faculty Advisor
 Siddhartha (Sid) Bhattacharyya sbhattacharyya@fit.edu
 
